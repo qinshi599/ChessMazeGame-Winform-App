@@ -1,0 +1,9 @@
+5,5
+0,0
+4,4
+0,0
+Kn,Kg,B,E,E
+Kg,E,P,R,B
+B,Kn,E,P,E
+E,P,E,B,Kn
+R,E,B,E,P
